@@ -1,0 +1,115 @@
+/* 기본 스타일 리셋 및 폰트 설정 */
+body {
+    font-family: 'Noto Sans KR', sans-serif;
+    background-color: #f4f4f4; /* 페이지 전체 배경색 */
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* 명함 전체를 감싸는 카드 스타일 */
+.card {
+    width: 800px;
+    background-color: #ffffff;
+    border-radius: 15px; /* 모서리를 둥글게 */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* 그림자 효과 */
+    overflow: hidden; /* 내부 요소가 모서리를 넘지 않도록 */
+}
+
+/* 헤더 스타일 */
+header {
+    background-color: #4a69bd; /* 포인트 컬러 */
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+/* 메인 컨텐츠 영역 스타일 */
+main {
+    display: flex; /* 내부 요소들을 가로로 배치 */
+    padding: 30px;
+}
+
+/* 프로필 사진 영역 */
+.profile-section {
+    flex: 1; /* flex 아이템 비율 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-right: 30px;
+}
+
+.profile-section img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* 이미지를 원형으로 */
+    object-fit: cover; /* 이미지가 찌그러지지 않게 */
+}
+
+/* 정보 텍스트 영역 */
+.info-section {
+    flex: 2; /* flex 아이템 비율 (프로필보다 2배) */
+}
+
+.info-section h2 {
+    font-size: 28px;
+    color: #4a69bd;
+    margin-top: 0;
+}
+
+.info-section p {
+    font-size: 16px;
+    line-height: 1.6; /* 줄 간격 */
+}
+
+/* Interest, Contact 등의 상세 정보 영역 */
+.details {
+    margin-top: 20px;
+}
+
+.details h3 {
+    border-bottom: 2px solid #f0f0f0; /* 제목 아래 얇은 선 */
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+.details ul {
+    list-style: none; /* 리스트 앞의 점 제거 */
+    padding: 0;
+}
+
+.details li {
+    margin-bottom: 8px;
+}
+
+.contact-links a {
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #4a69bd;
+    padding: 8px 15px;
+    border-radius: 5px;
+    margin-right: 10px;
+    font-weight: bold;
+    transition: background-color 0.3s; /* 부드러운 색상 변경 효과 */
+}
+
+.contact-links a:hover {
+    background-color: #3b5998; /* 마우스를 올렸을 때 색상 */
+}
+
+/* 푸터 스타일 */
+footer {
+    background-color: #f9f9f9;
+    color: #777;
+    text-align: center;
+    padding: 15px;
+    font-size: 12px;
+}
